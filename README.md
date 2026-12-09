@@ -25,3 +25,4 @@ US Army officer for nearly 25 years. I plan the work, make the calls and run wha
 My public projects live in [ValkyrieNexus](https://github.com/ValkyrieNexus).
 
 **Portfolio:** [deinelliott.dev](https://deinelliott.dev) · **LinkedIn:** [linkedin.com/in/wdelliott](https://www.linkedin.com/in/wdelliott/)
+
